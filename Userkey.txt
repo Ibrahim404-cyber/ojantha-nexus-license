@@ -1,0 +1,3 @@
+# Approved device IDs (one per line, # = comment)
+# Paste the HWID shown in the app ("YOUR DEVICE ID") below, e.g.:
+# NX-1A2B-3C4D-5E6F-7A8B
